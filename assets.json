@@ -1,0 +1,26 @@
+{
+  "Weapons": {
+    "Wooden Sword": 1234567890,
+    "Stone Sword": 1234567891,
+    "Iron Sword": 1234567892,
+    "Diamond Sword": 1234567893,
+    "Emerald Sword": 1234567894,
+    "Bow": 1234567895
+  },
+  "Sounds": {
+    "Sword Swing": 2345678901,
+    "Hit Marker": 2345678902,
+    "Kill Sound": 2345678903,
+    "Bed Break": 2345678904,
+    "Bow Shoot": 2345678905
+  },
+  "Blocks & Textures": {
+    "Wool Block": 3456789012,
+    "Stone Brick": 3456789013,
+    "Obsidian": 3456789014,
+    "Bed Texture": 3456789015
+  },
+  "Visuals": {
+    "Default Skybox": 4567890123
+  }
+}
