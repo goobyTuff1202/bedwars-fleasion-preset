@@ -1,0 +1,63 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Custom Hit Marker Sounds",
+      "replace_ids": [
+        6866062188,
+        11721810342,
+        11721810244,
+        11721810118
+      ],
+      "mode": "id",
+      "enabled": false,
+      "with_id": 0
+    },
+    {
+      "name": "Custom Kill Sounds",
+      "replace_ids": [
+        11665416738,
+        11665417153,
+        11665416681,
+        11665416471,
+        11665416322,
+        11665416397
+      ],
+      "mode": "id",
+      "enabled": false,
+      "with_id": 0
+    },
+    {
+      "name": "Custom Headshot Sound",
+      "replace_ids": [
+        13422552759
+      ],
+      "mode": "id",
+      "enabled": false,
+      "with_id": 0
+    },
+    {
+      "name": "Custom Sword Swing Sound",
+      "replace_ids": [
+        6760544639
+      ],
+      "mode": "id",
+      "enabled": false,
+      "with_id": 0
+    },
+    {
+      "name": "Mute Killstreak & Background Loops",
+      "replace_ids": [
+        11665416050,
+        11665416596,
+        11665416248,
+        11665415882,
+        11665416177,
+        13830535557,
+        10734314611,
+        11349583847
+      ],
+      "mode": "id",
+      "enabled": false
+    }
+  ]
+}
